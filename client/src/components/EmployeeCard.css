@@ -1,0 +1,78 @@
+.employee-card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.employee-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border-color: #444;
+}
+
+.employee-info {
+  flex: 1;
+}
+
+.employee-name {
+  margin: 0 0 0.5rem 0;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.employee-position {
+  margin: 0 0 0.25rem 0;
+  color: #646cff;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.employee-email {
+  margin: 0;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.employee-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 0.5rem 1rem;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.25s;
+  font-size: 0.9rem;
+}
+
+.edit-btn {
+  background-color: #646cff;
+}
+
+.edit-btn:hover {
+  background-color: #535bf2;
+}
+
+.delete-btn {
+  background-color: #ff4444;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+}
+
+.edit-btn:active,
+.delete-btn:active {
+  transform: scale(0.98);
+}
